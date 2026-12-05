@@ -82,7 +82,7 @@ for(var j=0;j<s.lessons.length;j++){var l=s.lessons[j];var msg='أريد طلب 
 L.innerHTML=o}
 document.getElementById("ce").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;if(b.hasAttribute("data-cg")){g=b.getAttribute("data-cg");si=0;draw()}else if(b.hasAttribute("data-cs")){si=+b.getAttribute("data-cs");draw()}});
 draw()})();</script>
-<script>(function(){var CEG={"8":"الصف الثامن","9":"الصف التاسع","10":"الصف العاشر","11":"الصف الحادي عشر","12":"الصف الثاني عشر"};var SM={"11":["الرياضيات","الفيزياء","الكيمياء","الأحياء"]};var sg="11",GR=document.getElementById("smgr"),LI=document.getElementById("smlist");
+<script>(function(){var CEG={"8":"الصف الثامن","9":"الصف التاسع","10":"الصف العاشر","11":"الصف الحادي عشر","12":"الصف الثاني عشر"};var SM={"11":["الرياضيات","الفيزياء","الكيمياء","الأحياء"],"12":["اللغة العربية","الرياضيات","الكيمياء","الأحياء","التربية الإسلامية"]};var sg="11",GR=document.getElementById("smgr"),LI=document.getElementById("smlist");
 var IC='<div class="ic"><svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="#6a3fb8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v16l-4-3-4 3-4-3-4 3z"/><path d="M9 8h6M9 12h6"/></svg></div>';
 function dr(){var h="",k;for(k in CEG)h+='<button class="chip'+(k==sg?" on":"")+'" data-sg="'+k+'">'+CEG[k]+'</button>';GR.innerHTML=h;
 var a=SM[sg];if(!a){LI.innerHTML='<p class="cenote" style="grid-column:1/-1;text-align:center">ملخصات هذا الصف قيد الإعداد.</p>';return}
